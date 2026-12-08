@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Koramangala Dosa Cafe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Koramangala Dosa Cafe</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Contact Us</h2>
+    <p><b>Address:</b> 399, Mahatyagi Laksmidevi Road, 4th Block, Koramangala, Bengaluru - 560034</p>
+    <p><b>Phone:</b> <a href="tel:+919110460962">91104 60962</a></p>
+    <p><b>Timings:</b> Every day, 7:00 AM to 11:00 PM</p>
+
+    <h2>Send Us a Message</h2>
+    <form id="contactForm" onsubmit="return checkForm()">
+      <label for="name">Name</label>
+      <input type="text" id="name">
+
+      <label for="phone">Phone Number</label>
+      <input type="text" id="phone">
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="4"></textarea>
+
+      <button type="submit" class="button">Send</button>
+    </form>
+
+    <h2>Find Us</h2>
+    <iframe src="https://maps.google.com/maps?q=Koramangala%20Dosa%20Cafe%2C%204th%20Block%2C%20Koramangala%2C%20Bengaluru&output=embed" title="Map"></iframe>
+  </main>
+
+  <footer>
+    <p>Koramangala Dosa Cafe | Phone: 91104 60962</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

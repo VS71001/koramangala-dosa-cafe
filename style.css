@@ -1,0 +1,138 @@
+/* Koramangala Dosa Cafe - style.css */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fffaf0;
+  color: #333;
+}
+
+/* Header and navigation */
+header {
+  background-color: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffd54f;
+}
+
+/* Main content */
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+h2 {
+  color: #2e7d32;
+}
+
+.banner {
+  background-color: #ffd54f;
+  text-align: center;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.button {
+  background-color: #2e7d32;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #1b5e20;
+}
+
+/* Boxes on the home page */
+.boxes {
+  display: flex;
+  gap: 15px;
+}
+
+.box {
+  flex: 1;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+}
+
+/* Menu table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #2e7d32;
+  color: white;
+}
+
+/* Contact form */
+form input, form textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+iframe {
+  width: 100%;
+  height: 250px;
+  border: 0;
+}
+
+/* Footer */
+footer {
+  background-color: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 30px;
+}
+
+/* For mobile phones */
+@media (max-width: 600px) {
+  .boxes {
+    flex-direction: column;
+  }
+
+  nav a {
+    display: block;
+    margin: 5px 0;
+  }
+}
+
+h3 {
+  margin-top: 25px;
+}
